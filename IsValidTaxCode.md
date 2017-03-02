@@ -1,0 +1,15 @@
+The `IsValidTaxCode` function should take a tax code and return if it exists in the 3rd party system or not. 
+
+## Declaration
+### `C#` 
+
+```c#
+public bool IsValidTaxCode(string taxCode)
+```
+ 
+### Parameter List
+
+<table>
+<tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
+<tr><td>taxCode</td><td>string</td><td>The tax code to retrieve.</td></tr>
+</table>
