@@ -6,7 +6,7 @@ Structure of an invoice line. Each invoice can have several lines.
 
 <table>
 <tr><th>Name </th><th>Type</th><th>Description</th><th>Constraints</th></tr>
-<tr><td>NetAmount</td><td>Decimal</td><td>Get/Set the net amount of the line.</td>  
+<tr><td>NetAmount</td><td>Decimal</td><td>Get/Set the net amount of the line.</td></tr>  
 <tr><td>Description</td><td>String</td><td>Get/Set the line description.</td><td></td></tr>
 <tr><td>DepartmentID</td><td>String</td><td>Get/Set the line department ID.</td><td></td></tr>
 <tr><td>GLAccountCode</td><td>String</td><td>Get/Set GL account code that the Net posting line will hit.</td><td></td></tr>
