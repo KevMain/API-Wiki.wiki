@@ -3,4 +3,5 @@
  * [[API]]
   * [[Customer Accounts]]
   * [[Tax Codes]]
+  * [[Accounting Periods]]
  * [[Data Structures]]
