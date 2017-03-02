@@ -6,4 +6,5 @@
   * [[Accounting Periods]]
   * [[Nominal Codes]]
   * [[Invoice Processing]]
+  * [[Pupils]]
  * [[Data Structures]]
