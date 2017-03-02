@@ -1,4 +1,4 @@
-[[Fee Billing API|https://github.com/accountsIQ/API-Wiki/wiki/Home]]
+[[Fee Billing API|https://github.com/KevMain/API-Wiki/wiki]]
 
  * [[API]]
   * [[Customer Accounts]]
