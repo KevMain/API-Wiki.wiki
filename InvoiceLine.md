@@ -13,7 +13,7 @@ Structure of an invoice line. Each invoice can have several lines.
 <tr><td>GLAccountCode</td><td>String</td><td>Get/Set GL account code that the Net posting line will hit.</td> 
 <td></td></tr>
 <tr><td>NetAmount</td><td>Decimal</td><td>Get/Set the net amount of the line.</td>  
-<td><ul><li>Cannot be negative.</li> 
+<td></td></tr> 
 <tr><td>TaxCode</td><td>String</td><td>Get/Set the tax code that will be applied to the line.</td>  
 <td><ul><li>Cannot be null or empty.</li><li>Cannot be longer than 50 characters long.</li><li>Must be upper case.</li> 
 <tr><td>TaxRate</td><td>Decimal</td><td>Get/Set the line tax rate. The tax rate is independent from the tax code.</td>
