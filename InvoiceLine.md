@@ -11,7 +11,7 @@ Structure of an invoice line. Each invoice can have several lines.
 <tr><td>DepartmentID</td><td>String</td><td>Get/Set the line department ID.</td>
 <td></td></tr>
 <tr><td>GLAccountCode</td><td>String</td><td>Get/Set GL account code that the Net posting line will hit.</td> 
-<td><ul><li>Cannot be null or empty.</li><li>Must be upper case.</li><li>Cannot be longer than 50 characters long.</li></ul></td></tr>
+<td></td></tr>
 <tr><td>NetAmount</td><td>Decimal</td><td>Get/Set the net amount of the line.</td>  
 <td><ul><li>Cannot be negative.</li> 
 <tr><td>TaxCode</td><td>String</td><td>Get/Set the tax code that will be applied to the line.</td>  
