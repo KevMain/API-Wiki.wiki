@@ -7,7 +7,5 @@ If help is required, please check first the [[FAQ]].
 
 ## API sections
 
- * [[Customer and Supplier Accounts]]
- * [[Defaults and Code Maintenance]]
- * [[Stock, Order and Invoice Processing]]
- * [[Transactions]]
+ * [[Customer Accounts]]
+ 
