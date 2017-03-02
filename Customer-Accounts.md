@@ -6,3 +6,5 @@ This section contains all the Customer accounts related APIs:
  * [[IsCustomerModified]]
  * [[GetCustomer]]
  * [[DeleteCustomer]]
+ * [[CreateCustomer]]
+ * [[UpdateCustomer]]
