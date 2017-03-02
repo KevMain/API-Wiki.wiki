@@ -8,4 +8,5 @@ If help is required, please check first the [[FAQ]].
 ## API sections
 
  * [[Customer Accounts]]
+ * [[Tax Codes]]
  
