@@ -17,6 +17,5 @@ Structure of an invoice line. Each invoice can have several lines.
 <tr><td>TaxCode</td><td>String</td><td>Get/Set the tax code that will be applied to the line.</td>  
 <td></td></tr> 
 <tr><td>TaxRate</td><td>Decimal</td><td>Get/Set the line tax rate. The tax rate is independent from the tax code.</td>
-<td><ul><li>Cannot be negative.</li><li>Cannot be more than 1 (i.e. 100%). 
-</li></li>
+<td></td></tr>
 </table>
