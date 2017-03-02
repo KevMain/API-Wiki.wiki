@@ -2,3 +2,4 @@
 * [[AccountingPeriod]]
 * [[Invoice]]
 * [[InvoiceLine]]
+* [[Pupil]]
