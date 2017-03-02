@@ -17,4 +17,4 @@ public Customer GetCustomer(string token, string customerCode)
 
 ## See Also
 
-Customer
+[[Customer]]
