@@ -1,4 +1,4 @@
-The `GetCustomer`function should retrieve a single Customer given its customer code from an entity. 
+The `IsValidCustomer` function should take a customer code and return if the customer exists in the external system or not. 
 
 ## Declaration
 ### `C#` 
