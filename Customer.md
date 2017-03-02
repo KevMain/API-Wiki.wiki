@@ -5,7 +5,7 @@ Represents a customer account in the iSAMS system.
 
 <table>
 <tr><th>Name </th><th>Type</th><th>Description</th><th>Constraints</th></tr>
-<tr><td>Code</td><td>String</td><td>Account code of customer.</td><td></td></tr></td></tr>
+<tr><td>Code</td><td>String</td><td>	Get the unique customer code in the system.</td><td></td></tr></td></tr>
 <tr><td>Name</td><td>String</td><td>Get/Set the customer's name.</td><td></td></tr></td></tr>
 <tr><td>Address 1</td><td>String</td><td>Get/Set the customer's first line of address.</td><td></td></tr></td></tr>
 <tr><td>Address 2</td><td>String</td><td>Get/Set the customer's second line of address.</td><td></td></tr></td></tr>
