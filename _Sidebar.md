@@ -5,4 +5,5 @@
   * [[Tax Codes]]
   * [[Accounting Periods]]
   * [[Nominal Codes]]
+  * [[Invoice Processing]]
  * [[Data Structures]]
