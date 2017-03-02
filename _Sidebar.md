@@ -4,4 +4,5 @@
   * [[Customer Accounts]]
   * [[Tax Codes]]
   * [[Accounting Periods]]
+  * [[Nominal Codes]]
  * [[Data Structures]]
