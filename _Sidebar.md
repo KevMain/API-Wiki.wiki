@@ -2,4 +2,5 @@
 
  * [[API]]
   * [[Customer Accounts]]
+  * [[Tax Codes]]
  * [[Data Structures]]
