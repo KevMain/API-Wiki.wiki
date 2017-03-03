@@ -1,4 +1,4 @@
-The `DeleteCustomer` function should delete a single Customer given its customer code and return if it was successful or not. 
+The `DeleteCustomer` function should delete a single Customer from the accounting package given its customer code and return if it was successful or not. 
 
 ## Declaration
 ### `C#` 
