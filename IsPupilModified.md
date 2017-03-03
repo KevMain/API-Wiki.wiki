@@ -1,4 +1,4 @@
-The `IsPupilModified` function should compare the sent pupil to the existing pupil in the 3rd party system and decide if the pupil needs to be updated. 
+The `IsPupilModified` function should compare the sent pupil to the existing pupil in the accounting package and decide if the pupil needs to be updated. 
 
 ## Declaration
 ### `C#` 
