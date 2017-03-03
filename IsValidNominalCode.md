@@ -1,4 +1,4 @@
-The `IsValidNominalCode` function should take a nominal code and return if it exists in the external system or not. 
+The `IsValidNominalCode` function should take a nominal code and return if it exists in the accounting package or not. 
 
 ## Declaration
 ### `C#` 
