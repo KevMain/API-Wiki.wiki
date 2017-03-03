@@ -1,4 +1,4 @@
-The `GetPupilBalance` function should returns a pupils balance from the 3rd party system.
+The `GetPupilBalance` function should returns a pupils balance from the accounting package.
 
 ## Declaration
 ### `C#` 
