@@ -1,4 +1,4 @@
-The `IsValidPupil` function should take a pupil Id and return if it exists in the 3rd party system or not. 
+The `IsValidPupil` function should take a pupil Id and return if it exists in the accounting package or not. 
 
 ## Declaration
 ### `C#` 
