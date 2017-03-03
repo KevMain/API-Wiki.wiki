@@ -1,4 +1,4 @@
-The `UpdatePupil` function should update a pupil in the 3rd party system from an entity and return if successful or not. 
+The `UpdatePupil` function should update a pupil in the accounting package from an entity and return if successful or not. 
 
 ## Declaration
 ### `C#` 
