@@ -1,4 +1,4 @@
-The `PostInvoice` function should create an invoice in the 3rd party system from an entity and return if successful or not. 
+The `PostInvoice` function should create an invoice in the accounting package from an entity and return if successful or not. 
 
 ## Declaration
 ### `C#` 
