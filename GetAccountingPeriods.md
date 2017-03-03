@@ -1,4 +1,4 @@
-The `GetAccountingPeriods` function should get all the accounting periods in the 3rd party system. 
+The `GetAccountingPeriods` function should get all the accounting periods in the accounting package. 
 
 ## Declaration
 ### `C#` 
