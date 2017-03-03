@@ -1,4 +1,4 @@
-The `IsValidTaxCode` function should take a tax code and return if it exists in the 3rd party system or not. 
+The `IsValidTaxCode` function should take a tax code and return if it exists in the accounting package or not. 
 
 ## Declaration
 ### `C#` 
