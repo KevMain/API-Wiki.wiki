@@ -11,7 +11,7 @@ public bool IsCustomerModified(Customer customer)
 
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
-<tr><td>Customer</td><td>string</td><td>The customer to compare.</td></tr>
+<tr><td>customer</td><td>Customer</td><td>The customer to compare.</td></tr>
 </table>
 
 ## See Also
