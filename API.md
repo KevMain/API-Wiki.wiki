@@ -9,5 +9,8 @@ If help is required, please check first the [[FAQ]].
 
  * [[Customer Accounts]]
  * [[Tax Codes]]
+ * [[Accounting Periods]]
  * [[Nominal Codes]]
+ * [[Invoice Processing]]
+ * [[Pupils]]
  
