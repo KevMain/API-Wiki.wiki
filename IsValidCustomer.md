@@ -1,4 +1,4 @@
-The `IsValidCustomer` function should take a customer code and return if the customer exists in the 3rd party system or not. 
+The `IsValidCustomer` function should take a customer code and return if the customer exists in the accounting package or not. 
 
 ## Declaration
 ### `C#` 
