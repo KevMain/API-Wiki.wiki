@@ -1,4 +1,4 @@
-The `CreateCustomer` function should create a customer in the 3rd party system from an entity and return if successful or not. 
+The `CreateCustomer` function should create a customer in the accounting package from an entity and return if successful or not. 
 
 ## Declaration
 ### `C#` 
@@ -11,7 +11,7 @@ public bool CreateCustomer(Customer customer)
 
 <table>
 <tr><th>Parameter</th><th>Type</th><th>Description</th></tr>
-<tr><td>customerCode</td><td>string</td><td>The customer.</td></tr>
+<tr><td>customer</td><td>Customer</td><td>The customer to create.</td></tr>
 </table>
 
 ## See Also
