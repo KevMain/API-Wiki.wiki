@@ -4,6 +4,5 @@ This section contains all the Customer accounts related APIs:
 
  * [[IsValidCustomer]]
  * [[IsCustomerModified]]
- * [[DeleteCustomer]]
  * [[CreateCustomer]]
  * [[UpdateCustomer]]
