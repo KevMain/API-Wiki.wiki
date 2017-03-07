@@ -10,5 +10,5 @@ Represents a pupil account in the iSAMS system.
 <tr><td>Surname</td><td>String</td><td>The pupil surname</td><td></td></tr></td></tr>
 <tr><td>Email</td><td>String</td><td>The pupil email</td><td></td></tr></td></tr>
 <tr><td>SchoolId</td><td>String</td><td>The pupil school Id.</td><td></td></tr></td></tr>
-<tr><td>PupilCode</td><td>String</td><td>The pupil code</td><td></td></tr></td></tr>
+<tr><td>PupilAccountCode</td><td>String</td><td>The pupil account code</td><td></td></tr></td></tr>
 </table>
