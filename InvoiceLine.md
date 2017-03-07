@@ -19,5 +19,7 @@ Structure of an invoice line. Each invoice can have several lines.
 <tr><td>GrossAmount</td><td>Decimal</td><td>The gross amount of the line.</td>  
 <td></td></tr>  
 <tr><td>TaxCode</td><td>String</td><td>The tax code that will be applied to the line.</td>  
-<td></td></tr> 
+<td></td></tr>
+<tr><td>PupilCode</td><td>String</td><td>The pupil code that will be applied to the line.</td>  
+<td></td></tr>
 </table>
