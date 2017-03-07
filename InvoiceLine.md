@@ -20,6 +20,6 @@ Structure of an invoice line. Each invoice can have several lines.
 <td></td></tr>  
 <tr><td>TaxCode</td><td>String</td><td>The tax code that will be applied to the line.</td>  
 <td></td></tr>
-<tr><td>PupilCode</td><td>String</td><td>The pupil code that will be applied to the line.</td>  
+<tr><td>PupilAccountCode</td><td>String</td><td>The pupil account code that will be applied to the line.</td>  
 <td></td></tr>
 </table>
