@@ -1,10 +1,10 @@
-The `IsValidNominalCode` function should take a nominal code and return if it exists in the accounting package or not. 
+The `IsExistingNominalCode` function should take a nominal code and return if it exists in the accounting package or not. 
 
 ## Declaration
 ### `C#` 
 
 ```c#
-public bool IsValidNominalCode(string nominalCode)
+public bool IsExistingNominalCode(string nominalCode)
 ```
  
 ### Parameter List
