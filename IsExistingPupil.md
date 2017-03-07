@@ -1,10 +1,10 @@
-The `IsValidPupil` function should take a pupil Id and return if it exists in the accounting package or not. 
+The `IsExistingPupil` function should take a pupil Id and return if it exists in the accounting package or not. 
 
 ## Declaration
 ### `C#` 
 
 ```c#
-public bool IsValidPupil(string pupilId)
+public bool IsExistingPupil(string pupilId)
 ```
  
 ### Parameter List
