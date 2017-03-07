@@ -1,10 +1,10 @@
-The `IsValidTaxCode` function should take a tax code and return if it exists in the accounting package or not. 
+The `IsExistingTaxCode` function should take a tax code and return if it exists in the accounting package or not. 
 
 ## Declaration
 ### `C#` 
 
 ```c#
-public bool IsValidTaxCode(string taxCode)
+public bool IsExistingTaxCode(string taxCode)
 ```
  
 ### Parameter List
