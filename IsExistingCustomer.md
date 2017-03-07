@@ -1,10 +1,10 @@
-The `IsValidCustomer` function should take a customer code and return if the customer exists in the accounting package or not. 
+The `IsExistingCustomer` function should take a customer code and return if the customer exists in the accounting package or not. 
 
 ## Declaration
 ### `C#` 
 
 ```c#
-public bool IsValidCustomer(string customerCode)
+public bool IsExistingCustomer(string customerCode)
 ```
  
 ### Parameter List
