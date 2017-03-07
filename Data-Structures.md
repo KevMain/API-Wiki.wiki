@@ -3,3 +3,4 @@
 * [[Invoice]]
 * [[InvoiceLine]]
 * [[Pupil]]
+* [[PostingStatus]]
