@@ -13,4 +13,5 @@ If help is required, please check first the [[FAQ]].
  * [[Nominal Codes]]
  * [[Invoice Processing]]
  * [[Pupils]]
+ * [[Direct Debits]]
  
