@@ -4,3 +4,4 @@
 * [[InvoiceLine]]
 * [[Pupil]]
 * [[PostingStatus]]
+* [[DirectDebitSchedule]]
