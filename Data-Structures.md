@@ -5,3 +5,4 @@
 * [[Pupil]]
 * [[PostingStatus]]
 * [[DirectDebitSchedule]]
+* [[DirectDebitScheduledPayment]]
